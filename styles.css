@@ -346,22 +346,6 @@ ul {
     box-shadow: 0 10px 24px rgba(26, 38, 53, .08);
 }
 
-.contact-email-icon {
-    width: 60px;
-    height: 60px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 14px;
-    background: rgba(214, 224, 241, .2);
-    margin-bottom: 20px;
-}
-
-.contact-email-icon svg {
-    width: 32px;
-    height: 32px;
-}
-
 #contact .contact-label {
     font-size: .65rem;
     letter-spacing: .2em;
@@ -1079,23 +1063,6 @@ ul {
     padding: 20px 20px 22px;
 }
 
-.about-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 36px;
-    height: 36px;
-    margin-bottom: 14px;
-    border-radius: 7px;
-    background: #8299b3;
-    color: #fff;
-}
-
-.about-icon svg {
-    width: 27px;
-    height: 27px;
-}
-
 #about .about-feature h3 {
     margin: 0 0 12px;
     font-size: 1.6rem;
@@ -1561,55 +1528,14 @@ ul {
 }
 
 .coursework-card-top {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 10px;
+    display: block;
     margin-bottom: 8px;
-}
-
-.coursework-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 52px;
-    height: 52px;
-    border-radius: 10px;
-    flex-shrink: 0;
-}
-
-.coursework-icon svg {
-    width: 29px;
-    height: 29px;
-}
-
-/* Coordinated pastel icon tiles distinguish subject areas. */
-.coursework-icon-blue {
-    background: #dfe8f3;
-    color: #2c5b8c;
-}
-.coursework-icon-coral {
-    background: #fae4dc;
-    color: #914d3d;
-}
-.coursework-icon-lavender {
-    background: #e9e1ee;
-    color: #334b78;
-}
-.coursework-icon-sage {
-    background: #e0e9de;
-    color: #357382;
-}
-.coursework-icon-mint {
-    background: #e0eae2;
-    color: #357382;
 }
 
 .coursework-code {
     color: #46799f;
     font-size: 0.68rem;
     letter-spacing: 0.1em;
-    padding-top: 8px;
     white-space: nowrap;
 }
 
@@ -2012,34 +1938,11 @@ ul {
     border-radius: 3px;
 }
 
-/* Coursework card anchors: restrained icon tiles and collection numbering. */
+/* Coursework card anchors: collection numbering above the project title. */
 .work-course-top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
+    display: block;
     margin-bottom: 12px;
 }
-
-.work-course-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 36px;
-    height: 36px;
-    border-radius: 9px;
-    color: #264967;
-}
-
-.work-course-icon svg {
-    width: 21px;
-    height: 21px;
-}
-
-.work-course-icon-blue { background: #dfe8f3; }
-.work-course-icon-sage { background: #e2eadd; }
-.work-course-icon-lavender { background: #e9e2ef; }
-.work-course-icon-coral { background: #f5e3dc; }
 
 .work-course-number {
     font-size: 0.64rem;
@@ -2307,7 +2210,7 @@ ul {
     transform: translateX(3px);
 }
 
-/* Three equal cards reuse Projects badges, icons, and link styling. */
+/* Featured cards reuse Projects technology badges and link styling. */
 .home-building-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -2326,48 +2229,13 @@ ul {
 }
 
 .home-card-top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
     margin-bottom: 16px;
-}
-
-.home-project-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 42px;
-    height: 42px;
-    border-radius: 10px;
-    flex-shrink: 0;
-}
-
-.home-project-icon svg {
-    width: 25px;
-    height: 25px;
-}
-
-.home-project-icon-coral {
-    background: #f7e8df;
-    color: #a3665c;
-}
-
-.home-project-icon-sage {
-    background: #e6eddf;
-    color: #5c7a61;
-}
-
-.home-project-icon-blue {
-    background: #e1eaf4;
-    color: #4b7398;
 }
 
 .home-project-category {
     color: #607b95;
     font-size: 0.62rem;
     letter-spacing: 0.15em;
-    text-align: right;
 }
 
 #home .home-building-card h3 {
@@ -6274,23 +6142,6 @@ nav > .tab-btn:focus-visible {
     padding-left: 26px;
 }
 
-#consulting .consulting-strength-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 48px;
-    height: 48px;
-    border-radius: 12px;
-    background: #eaeef7;
-    color: #183f74;
-    margin-bottom: 14px;
-}
-
-#consulting .consulting-strength-icon svg {
-    width: 28px;
-    height: 28px;
-}
-
 #consulting .consulting-strength-grid h4 {
     font-size: 1.3rem;
     line-height: 1.18;
@@ -6539,8 +6390,7 @@ nav > .tab-btn:focus-visible {
    connect confirmed endpoints only; no unverified annual values are plotted. */
 #boeing-project .boeing-analysis { display: grid; grid-template-columns: .83fr 1.4fr; gap: 42px; }
 #boeing-project .boeing-contributions { padding-right: 38px; border-right: 1px solid var(--boeing-line); }
-#boeing-project .boeing-contribution { display: flex; align-items: flex-start; gap: 15px; margin-top: 22px; }
-#boeing-project .boeing-contribution > svg { box-sizing: content-box; padding: 10px; background: #edf0f4; border-radius: 12px; }
+#boeing-project .boeing-contribution { margin-top: 22px; }
 #boeing-project .boeing-contribution p { font-size: .88rem; line-height: 1.5; margin-top: 5px; }
 #boeing-project .boeing-financial { min-width: 0; }
 #boeing-project .boeing-financial h3 { font-size: clamp(1.5rem, 2.1vw, 2rem); margin-bottom: 8px; }
