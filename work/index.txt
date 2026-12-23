@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/_next/static/chunks/065wld-2i1cno.js"
+6:"/_next/static/chunks/1h8xxnfk-fnks.js"
+7:"/_next/static/chunks/05qlb_4i1vctm.js"
+8:I[40569,["$5","$6","$7"],"default"]
+9:I[7895,["$5","$6","$7"],"default"]
+a:I[22016,["$6"],""]
+b:I[79940,["$5","$6","$7"],"default"]
+f:I[9218,["$5","$6","$7"],"default"]
+10:I[97367,["$2"],"OutletBoundary"]
+11:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$2"],"$13"]
+16:"MetadataBoundary"
+17:I[97367,["$2"],"$16"]
+19:I[68027,[],"default",1]
+:HL["/_next/static/chunks/0rveldabyiwq4.css","style"]
+:HL["/_next/static/chunks/2grid-149yvo9.css","style"]
+:HL["/_next/static/media/3679aa72a9b9035f-s.p.0h6ig86gwutp4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/61e56fd33ece1ad8-s.p.0op912u62qdhl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/b8dfa3d21eb22018-s.p.3lxpqujs87tck.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/cf9a11b6772b9533-s.p.1elj1f4z6aq4a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+d:X
+e:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"td v1","children":[["$","$L8",null,{}],["$","$L9",null,{"current":"/work"}],["$","main",null,{"id":"main","tabIndex":-1,"className":"td-page","children":["$","$Lf",null,{"page":true}]}],["$","$Lb",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/065wld-2i1cno.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1h8xxnfk-fnks.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/05qlb_4i1vctm.js","async":true,"nonce":"$undefined"}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":false,"v":null}}]]
+c:[["children",{"s":"work","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qe"}]]
+0:{"P":null,"c":["","work",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0rveldabyiwq4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/2grid-149yvo9.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"_3FO4rG_variable _86MWLW_variable L9kmiW_variable","children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"document.documentElement.classList.add('js');setTimeout(function(){if(!window.__tdReady)document.documentElement.classList.remove('js')},4000)"}}]}],["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"td v1","children":[["$","$L8",null,{}],["$","$L9",null,{"current":"/404"}],["$","main",null,{"id":"main","tabIndex":-1,"className":"v1-lost","children":[["$","h1",null,{"children":["Return to ",["$","em",null,{"children":"sender."}]]}],["$","p",null,{"children":"That page doesn’t exist, or it has moved."}],["$","$La",null,{"className":"td-tag","href":"/","children":["$","span",null,{"className":"td-tag__label","children":"Go to the homepage"}]}]]}],["$","$Lb",null,{}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":"$L15"}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":"$L18"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$19",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0rveldabyiwq4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/2grid-149yvo9.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"2lc9RFVmGa84tOFbXgk5w"}
+d:C
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1a:I[27201,["$2"],"IconMark"]
+12:null
+18:[["$","title","0",{"children":"Case studies: Teagan Donnelly"}],["$","meta","1",{"name":"description","content":"An award-winning healthcare app, a delivered nonprofit website, a consulting strategy and a 36-hour fintech build."}],["$","meta","2",{"property":"og:title","content":"Case studies: Teagan Donnelly"}],["$","meta","3",{"property":"og:description","content":"An award-winning healthcare app, a delivered nonprofit website, a consulting strategy and a 36-hour fintech build."}],["$","meta","4",{"property":"og:image","content":"https://teagandonnelly.com/opengraph-image.png?opengraph-image.1-x4mi8j4tki-.png"}],["$","meta","5",{"property":"og:image:type","content":"image/png"}],["$","meta","6",{"property":"og:image:width","content":"1200"}],["$","meta","7",{"property":"og:image:height","content":"630"}],["$","meta","8",{"property":"og:image:alt","content":"Teagan Donnelly, software engineer with a strategist’s mind, beside a stamp-framed portrait"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Case studies: Teagan Donnelly"}],["$","meta","11",{"name":"twitter:description","content":"An award-winning healthcare app, a delivered nonprofit website, a consulting strategy and a 36-hour fintech build."}],["$","meta","12",{"name":"twitter:image","content":"https://teagandonnelly.com/opengraph-image.png?opengraph-image.1-x4mi8j4tki-.png"}],["$","meta","13",{"name":"twitter:image:alt","content":"Teagan Donnelly, software engineer with a strategist’s mind, beside a stamp-framed portrait"}],["$","meta","14",{"name":"twitter:image:type","content":"image/png"}],["$","meta","15",{"name":"twitter:image:width","content":"1200"}],["$","meta","16",{"name":"twitter:image:height","content":"630"}],["$","link","17",{"rel":"icon","href":"/icon.svg?icon.2-g_ke3pksvdm.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","18",{}]]
